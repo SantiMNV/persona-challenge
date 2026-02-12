@@ -1,0 +1,22 @@
+---
+description: Throxy persona ranking challenge context and specifications
+globs: challenge/**,src/lib/persona-spec.ts,src/lib/services/ranking.service.ts,src/app/**/ranking/**
+alwaysApply: false
+---
+
+# Throxy Persona Ranking Challenge Context
+
+This challenge is to build a persona ranking system for Throxy: qualify lead relevance against the ideal persona and rank the best contacts per company.
+
+Use this file as a quick orientation. Detailed requirements and rules are in the challenge docs below.
+
+## Where To Find Full Context
+- `challenge/assesment.md`: full challenge brief, MVP scope, tech stack, evaluation criteria, and bonuses.
+- `challenge/data_shapes.md`: CSV schemas for `leads.csv` and `eval_set.csv`.
+- `challenge/persona_spec_clean.md`: ideal persona logic (company-size targeting, role priorities, exclusions).
+- `challenge/personal_thoughts.md`: intended simple ranking flow.
+
+## General Objective
+- Rank leads by relevance to Throxy's target buyer persona.
+- Exclude clearly non-relevant contacts.
+- Keep the solution simple, reusable, and end-to-end functional.
