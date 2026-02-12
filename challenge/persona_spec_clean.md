@@ -24,8 +24,6 @@ At early-stage companies, founders are operationally involved in sales and make 
 | 4 | Managing Director | 4/5 |
 | 5 | Head of Sales | 4/5 |
 
-**Buying trigger:** "I don't have time to do outbound myself anymore."
-
 ---
 
 ### SMB (51-200 employees)
@@ -43,8 +41,6 @@ Sales leadership exists but lacks resources to build sophisticated outbound infr
 | 5 | CRO (Chief Revenue Officer) | 4/5 |
 | 6 | Head of Revenue Operations | 4/5 |
 | 7 | VP of Growth | 4/5 |
-
-**Buying trigger:** "My team can't keep up with our growth goals."
 
 ---
 
@@ -66,8 +62,6 @@ Established sales organizations struggling with pipeline quality and BDR product
 
 **Champions (for multi-threading):** Sales Managers, BDR Managers, RevOps Managers
 
-**Buying trigger:** "We need to improve outbound efficiency and pipeline predictability."
-
 ---
 
 ### Enterprise (1,000+ employees)
@@ -87,8 +81,6 @@ Complex buying processes. CEOs are too far removed—target VP and Director leve
 | 7 | VP of Field Sales | 4/5 |
 
 **Champions (essential):** BDR Managers, Directors of Sales Operations, RevOps Managers
-
-**Buying trigger:** "We need to hit aggressive growth targets with better outbound execution."
 
 ---
 
@@ -115,8 +107,6 @@ Complex buying processes. CEOs are too far removed—target VP and Director leve
 | Director | 2/5 | 4/5 | 5/5 | 4/5 |
 | Manager | 1/5 | 2/5 | 3/5 | 3/5 |
 | Individual Contributor | 0/5 | 0/5 | 1/5 | 1/5 |
-
-*Note: ICs (BDRs/SDRs) are not decision-makers. At Mid-Market and Enterprise, they may serve as internal champions who can refer you upward, but should not be primary targets.*
 
 ---
 

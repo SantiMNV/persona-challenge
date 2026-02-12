@@ -65,10 +65,12 @@ export const SCORING_CONFIG = {
   },
 } as const;
 
+// Normalize priority to a value between 0 and 1.
 export function normalizePriority(priority: number): number {
   return clamp01(priority / MAX_SIGNAL_SCORE);
 }
 
+// Normalize rank to a value between 0 and rank length.
 export function normalizeRank(rank: number, totalRanks: number): number {
   if (totalRanks <= 1) {
     return rank <= 1 ? 1 : 0;
