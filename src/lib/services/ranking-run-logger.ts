@@ -47,13 +47,31 @@ export function createRankingRunLog(
 }
 
 export async function persistRankingRunLog(runLog: RankingRunLog): Promise<void> {
-  const outputDir = path.join(process.cwd(), "challenge", "output", "ranking-runs");
-  await mkdir(outputDir, { recursive: true });
+  try {
+    const outputDir = resolveRunLogDirectory();
+    await mkdir(outputDir, { recursive: true });
 
-  const filePath = path.join(outputDir, `${runLog.runTimestamp}.json`);
-  await writeFile(filePath, JSON.stringify(runLog, null, 2), "utf-8");
+    const filePath = path.join(outputDir, `${runLog.runTimestamp}.json`);
+    await writeFile(filePath, JSON.stringify(runLog, null, 2), "utf-8");
+  } catch (error) {
+    // Logging should never break the ranking flow.
+    console.warn("Failed to persist ranking run log:", error);
+  }
 }
 
 function toFileTimestamp(date: Date): string {
   return date.toISOString().replace(/[:.]/g, "-");
+}
+
+function resolveRunLogDirectory(): string {
+  if (process.env.RANKING_RUN_LOG_DIR) {
+    return process.env.RANKING_RUN_LOG_DIR;
+  }
+
+  // Vercel serverless filesystem is read-only except for /tmp.
+  if (process.env.VERCEL) {
+    return path.join("/tmp", "challenge", "output", "ranking-runs");
+  }
+
+  return path.join(process.cwd(), "challenge", "output", "ranking-runs");
 }
