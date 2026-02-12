@@ -2,6 +2,7 @@
 
 # Project
 challenge/*.csv
+challenge/output/*
 
 # dependencies
 /node_modules
