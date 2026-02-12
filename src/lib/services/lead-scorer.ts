@@ -10,6 +10,8 @@ import {
 import type { CompanySize, DepartmentPriorityKey, SeniorityBucket } from "@/lib/persona-spec";
 import type { LeadEvaluation, LeadScore } from "@/lib/services/ranking-types";
 
+const DB_MAX_SCORE = 99.9999;
+
 export function assignScores(evaluations: LeadEvaluation[]): LeadScore[] {
   return evaluations.map((evaluation) => {
     const score = calculateScore(evaluation);
@@ -54,7 +56,7 @@ function calculateScore(evaluation: LeadEvaluation): number {
     ? SCORING_CONFIG.multipliers.championBoost
     : 1;
   const adjustedScore = Math.min(
-    100,
+    DB_MAX_SCORE,
     weightedScore * 100 * softPenaltyMultiplier * championBoostMultiplier,
   );
 
